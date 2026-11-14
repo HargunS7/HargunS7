@@ -5,7 +5,8 @@
 
 <p align="center">
   I build backends for access control and security telemetry. Most of my recent work has been on IAM systems, permissioned blockchain, and anomaly detection.<br/>
-  Just finished a research internship at National Formosa University, Taiwan. My first-author paper from it was accepted at ICEA 2026 (ACM ICPS).
+  Just finished a research internship at National Formosa University, Taiwan. My first-author paper from it was accepted at ICEA 2026 (ACM ICPS).<br/>
+  Based in Ras Al Khaimah, UAE, and open to backend and security roles across the GCC.
 </p>
 
 <p align="center">
@@ -39,6 +40,35 @@ Hyperledger Besu, Solidity, QBFT, Python, scikit-learn, ethers.js
 
 ---
 
+### PitchPandas (verified startup events)
+
+<a href="https://pitchpandas.com"><img src="https://img.shields.io/badge/Live_Site-000000?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+
+A phone-first event platform for startup communities in Chandigarh, Mohali and Panchkula: RSVP in seconds, check in at the door, and count who actually showed up.
+
+- Every privileged call goes through a Fastify backend, with Zod API contracts shared by the frontend and backend
+- Postgres row-level security on every table as a second, independent layer behind the backend
+- Offline-capable door check-in, a strict Content-Security-Policy, and pgTAP plus Playwright in CI
+
+Next.js, Fastify, Zod, Supabase (PostgreSQL), Google Cloud Run
+
+---
+
+### Line HR Manpower (partner portal and jobs site, Dubai)
+
+<a href="https://partners.linehrmanpower.com"><img src="https://img.shields.io/badge/Partner_Portal-000000?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linehrmanpower.com"><img src="https://img.shields.io/badge/Company_Site-000000?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+
+Two sites for a recruitment company in Dubai.
+
+- Partner portal where recruitment agencies apply in five steps with autosave, sign the agreement online and upload documents
+- Live UAE job board with trade, location, nationality and visa filters, plus an Ops console for jobs, applications and partner emails on Postgres row-level security
+- Company jobs board on a CMS collection: search, filters, a page per job and one-tap WhatsApp apply
+
+React, TypeScript, Supabase, Cloudflare Pages and Workers, Wix CMS
+
+---
+
 ### IdentityFlow (IAM system)
 
 <a href="https://identity-flow-mu.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
@@ -57,7 +87,6 @@ Node.js/Express, PostgreSQL, Prisma, JWT, RBAC, Docker
 ### Momento (event management)
 
 <a href="https://momento-mu-drab.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/HargunS7/Momento"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" /></a>
 
 Multi-tenant, multi-role backend where the event lifecycle is the security boundary.
 
